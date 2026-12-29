@@ -1,4 +1,4 @@
-Sensor Monitor Project – Explanation
+Sensor Motor Project – Explanation
 
 Project Title: Sensor Monitor
 
